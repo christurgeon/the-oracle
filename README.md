@@ -4,6 +4,8 @@
 
 Prediction market trading bot for [Kalshi](https://kalshi.com), a CFTC-regulated exchange. The strategy engine, execution, and analytics are written in Python.
 
+For the story behind the project, including the strategies that failed, read [The Oracle: Trading Weather, Being Wrong](https://christurgeon.com/blog/trading-weather-markets).
+
 > **Risk notice.** This is a personal research and trading system, published for its
 > engineering and its research method. It is **not a profitable strategy**: the research
 > notes in `docs/research/` record mostly negative results, and no strategy here has a
